@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Dance Styles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <div class="site-heading">
+        <p class="eyebrow">Dance in Motion</p>
+        <h1>Contact</h1>
+    </div>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="hiphop.html">Hip Hop</a>
+        <a href="ballet.html">Ballet</a>
+        <a href="contemporary.html">Contemporary</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Contact & Dance Interest Form</h1>
+
+    <p>Fill out this form to share your dance interests, sign up for updates, or ask questions.</p>
+
+    <form action="https://your-webhook-url-here" method="POST">
+
+        <!-- Name -->
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <!-- Email -->
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <!-- Phone with pattern -->
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+               title="Format: 123-456-7890">
+
+        <!-- Age -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="5" max="120">
+
+        <!-- Select dropdown (explicit required technique) -->
+        <label for="style">Favorite Dance Style:</label>
+        <select id="style" name="style" required>
+            <option value="" disabled selected>Select a style</option>
+            <option value="hip-hop">Hip Hop</option>
+            <option value="contemporary">Contemporary</option>
+            <option value="ballet">Ballet</option>
+            <option value="other">Other</option>
+        </select>
+
+        <!-- Fieldset with radio buttons -->
+        <fieldset>
+            <legend>Experience Level</legend>
+
+            <label for="beginner">
+                <input type="radio" id="beginner" name="experience" value="beginner" required>
+                Beginner
+            </label>
+
+            <label for="intermediate">
+                <input type="radio" id="intermediate" name="experience" value="intermediate">
+                Intermediate
+            </label>
+
+            <label for="advanced">
+                <input type="radio" id="advanced" name="experience" value="advanced">
+                Advanced
+            </label>
+        </fieldset>
+
+        <!-- Textarea -->
+        <label for="message">Tell us about your dance background:</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <img src="images/2dc62fc685a5747b882d425b40af1525.png" width="1000" height="350" alt="decorative line divider">
+
+    <h2>Media</h2>
+
+    <!-- Video -->
+    <video src="media/Nothing Else Matters-cut.mp4" width="1000" height="350" controls>
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Audio -->
+    <audio src="media/I Want More - Non Copyright Music [Rock].mp3" controls>
+        Your browser does not support the audio element.
+    </audio>
+
+</main>
+
+<footer>
+    <p>2026 Dance Styles | Made by Morgan McLennan</p>
+</footer>
+
+</body>
+</html>
